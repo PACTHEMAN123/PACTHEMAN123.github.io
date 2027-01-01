@@ -2,10 +2,10 @@
 title: Policy Optimization from REINFORCE to GRPO
 date: 2027-01-01T16:11:00+08:00
 tags: [Reinforcement-Learning]
-summary: How do we decide which actions deserve credit and how far to update a policy? A step-by-step derivation of REINFORCE, TRPO, PPO, and GRPO.
+summary: A quick introduction to policy gradients and the ideas behind REINFORCE, TRPO, PPO, and GRPO.
 ---
 
-> **TL;DR** — REINFORCE weights sampled actions by their returns. TRPO constrains how much the policy can change. PPO uses clipping to discourage large updates. GRPO estimates advantages by comparing rewards across answers to the same prompt, eliminating the need for a separate critic.
+> **TL;DR** — This is a quick, beginner-friendly walkthrough of policy optimization, starting with the basic policy gradient and working through REINFORCE, TRPO, PPO, and GRPO.
 
 ## Policy Gradients
 
