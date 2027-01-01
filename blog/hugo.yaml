@@ -1,8 +1,7 @@
 baseURL: https://pactheman123.github.io/blogs/
 title: PAC's Blog
 theme: PaperMod
-defaultContentLanguage: zh
-hasCJKLanguage: true
+defaultContentLanguage: en
 timeZone: Asia/Shanghai
 disablePathToLower: true
 permalinks:
@@ -17,19 +16,20 @@ outputs:
 
 menus:
   main:
-    - {name: 归档, identifier: archives, url: "archives/", weight: 1}
-    - {name: 标签, identifier: tags, url: "tags/", weight: 2}
-    - {name: 搜索, identifier: search, url: "search/", weight: 3}
-    - {name: 学术主页, url: "../", weight: 4}
+    - {name: Series, identifier: series, url: "series/", weight: -1}
+    - {name: Archives, identifier: archives, url: "archives/", weight: 1}
+    - {name: Tags, identifier: tags, url: "tags/", weight: 2}
+    - {name: Search, identifier: search, url: "search/", weight: 3}
+    - {name: Academic Home, url: "../", weight: 4}
 
 params:
-  description: Jiayu Xiao 的技术博客，记录操作系统、网络和机器学习系统的学习与实践。
+  description: Notes by Jiayu Xiao on operating systems, computer networks, and machine learning systems.
   author: Jiayu Xiao
   hideAuthor: true
   mainSections: [posts]
   defaultTheme: auto
   disableSpecial1stPost: true
-  DateFormat: 2006年1月2日
+  DateFormat: Jan 2, 2006
   ShowReadingTime: true
   ShowCodeCopyButtons: true
   ShowPostNavLinks: true
@@ -49,3 +49,10 @@ markup:
     endLevel: 3
   highlight:
     noClasses: false
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['$$', '$$'], ['\[', '\]']]
+          inline: [['\(', '\)']]

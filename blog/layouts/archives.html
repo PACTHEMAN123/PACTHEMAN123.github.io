@@ -1,0 +1,15 @@
+{{ define "main" }}
+<header class="page-header"><h1>{{ .Title }}</h1></header>
+{{ $entries := partialCached "templates/_funcs/main-section-pages.html" . site.Language.Lang }}
+{{ range $entries.GroupByDate "2006" }}
+<section class="archive-year">
+  <h2 id="{{ .Key }}">{{ .Key }}</h2>
+  {{ range .Pages }}
+  <a class="archive-entry" href="{{ .RelPermalink }}">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+    <span>{{ .Title }}{{ if .Params.collection }} <small>· {{ len .RegularPages }} chapters</small>{{ end }}</span>
+  </a>
+  {{ end }}
+</section>
+{{ end }}
+{{ end }}

@@ -1,0 +1,4 @@
+{{- /* PaperMod uses this collection for the home feed, archives and post navigation. */ -}}
+{{- $posts := where site.RegularPages "Type" "in" site.Params.mainSections -}}
+{{- $series := where site.Pages "Params.collection" true -}}
+{{- return (union $posts $series).ByDate.Reverse -}}

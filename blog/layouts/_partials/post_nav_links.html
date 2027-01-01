@@ -1,0 +1,18 @@
+{{- $pages := partialCached "templates/_funcs/main-section-pages.html" . site.Language.Lang -}}
+{{- if .Parent.Params.collection }}
+  {{- $pages = .Parent.RegularPages.ByWeight }}
+{{- end }}
+{{- if and (gt (len $pages) 1) (in $pages .) }}
+<nav class="paginav" aria-label="Reading order">
+  {{- with $pages.Next . }}
+  <a class="prev" rel="prev" href="{{ .RelPermalink }}">
+    <span class="title">« Previous</span><span>{{ .Title }}</span>
+  </a>
+  {{- end }}
+  {{- with $pages.Prev . }}
+  <a class="next" rel="next" href="{{ .RelPermalink }}">
+    <span class="title">Next »</span><span>{{ .Title }}</span>
+  </a>
+  {{- end }}
+</nav>
+{{- end }}

@@ -17,3 +17,64 @@
   .entry-header h2 { font-size: 21px; }
   .post-content { font-size: 17px; }
 }
+
+.display-math {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: .6em 0;
+  margin-bottom: var(--content-gap);
+}
+
+.display-math math {
+  min-width: max-content;
+  margin-inline: auto;
+}
+
+.archive-entry, .chapters a {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 4em 1fr;
+  align-items: baseline;
+}
+
+.archive-entry time, .archive-entry small, .chapter-number, .chapters p {
+  color: var(--secondary);
+}
+
+.archive-entry:hover span, .chapters a:hover h2 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.chapters { list-style: none; padding: 0; }
+.chapters a {
+  grid-template-columns: 2em 1fr;
+  border-top: 1px solid var(--border);
+  padding: 20px 0;
+}
+.chapter-number { font-variant-numeric: tabular-nums; }
+.chapters h2 { font-size: 1.15em; line-height: 1.35; }
+.chapters p { margin-block: 6px; font-size: 16px; }
+
+@media (max-width: 540px) {
+  .menu {
+    width: 100%;
+    justify-content: space-between;
+    column-gap: 8px;
+    line-height: 2.8;
+    margin-bottom: 12px;
+  }
+  .menu a { font-size: clamp(12px, 3.6vw, 16px); }
+  .chapters a { grid-template-columns: 1.5em 1fr; gap: 6px; }
+}
+
+/* Chromium ignores the MathML columnalign attribute on aligned equations. */
+mtable[columnalign="right left"] > mtr > mtd:first-child {
+  text-align: right;
+  padding-right: 0;
+}
+mtable[columnalign="right left"] > mtr > mtd:last-child {
+  text-align: left;
+  padding-left: 0;
+}
+mtable[columnalign="left left"] > mtr > mtd { text-align: left; }

@@ -1,0 +1,21 @@
+{{ define "main" }}
+<header class="page-header">
+  {{ partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  <p class="post-description">{{ .Description }}</p>
+</header>
+<ol class="chapters">
+  {{ range $index, $page := .RegularPages.ByWeight }}
+  <li>
+    <a href="{{ .RelPermalink }}">
+      <span class="chapter-number">{{ printf "%02d" (add $index 1) }}</span>
+      <div>
+        <h2>{{ .Title }}</h2>
+        <p>{{ .Summary | plainify }}</p>
+        <div class="entry-footer">{{ partial "post_meta.html" . }}</div>
+      </div>
+    </a>
+  </li>
+  {{ end }}
+</ol>
+{{ end }}

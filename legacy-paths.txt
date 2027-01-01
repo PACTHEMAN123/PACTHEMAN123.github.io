@@ -1,50 +1,50 @@
 2024/08/29/hello-world/
-2024/08/30/CPU虚拟化/
-2024/08/30/Squeeze-Compressor/
-2024/08/30/test2/
-2024/08/30/内存虚拟化/
-2024/08/30/并发/
-2024/09/12/CS144-check0/
-2024/09/12/CS144-check1/
-2024/09/12/应用层/
-2024/09/12/运输层/
-2024/09/19/CS144-check2/
-2024/09/24/CS144-check3/
-2024/09/25/CS144-check4/
-2024/09/26/网络层/
-2024/09/30/CS144-check5/
-2024/09/30/CS144-check6/
-2024/09/30/CS144-check7/
-2024/10/03/链路层/
-2025/01/18/RCore-三叶虫/
-2025/01/18/RCore-邓氏鱼/
-2025/01/24/RCore-始初龙/
-2025/01/24/RCore-腔骨龙/
-2025/01/25/CMU10414-hw0/
-2025/02/06/RCore-头甲龙/
-2025/02/06/工具流美化/
-2025/02/09/如何阅读源码/
-2025/02/13/RCore-伤齿龙/
-2025/02/18/RCore-霸王龙/
-2025/02/27/内核赛周记1/
-about/
-archives/2024/08/
-archives/2024/09/
-archives/2024/09/page/2/
-archives/2024/10/
-archives/2024/
-archives/2024/page/2/
-archives/2025/01/
-archives/2025/02/
-archives/2025/
-archives/2025/page/2/
-archives/
-archives/page/2/
-archives/page/3/
-categories/
-links/
+2024/08/30/CPU虚拟化/ blogs/series/operating-systems/cpu-virtualization/
+2024/08/30/Squeeze-Compressor/ blogs/2024/08/30/sz-compression/
+2024/08/30/test2/ blogs/2024/08/30/markdown-rendering-test/
+2024/08/30/内存虚拟化/ blogs/series/operating-systems/memory-virtualization/
+2024/08/30/并发/ blogs/series/operating-systems/concurrency/
+2024/09/12/CS144-check0/ blogs/series/cs144/checkpoint-0-byte-streams/
+2024/09/12/CS144-check1/ blogs/series/cs144/checkpoint-1-reassembly/
+2024/09/12/应用层/ blogs/series/computer-networking/application-layer/
+2024/09/12/运输层/ blogs/series/computer-networking/transport-layer/
+2024/09/19/CS144-check2/ blogs/series/cs144/checkpoint-2-tcp-receiver/
+2024/09/24/CS144-check3/ blogs/series/cs144/checkpoint-3-tcp-sender/
+2024/09/25/CS144-check4/ blogs/series/cs144/checkpoint-4-testing-tcp/
+2024/09/26/网络层/ blogs/series/computer-networking/network-layer/
+2024/09/30/CS144-check5/ blogs/series/cs144/checkpoint-5-network-interface/
+2024/09/30/CS144-check6/ blogs/series/cs144/checkpoint-6-routing/
+2024/09/30/CS144-check7/ blogs/series/cs144/checkpoint-7-end-to-end/
+2024/10/03/链路层/ blogs/series/computer-networking/link-layer/
+2025/01/18/RCore-三叶虫/ blogs/series/rcore/bare-metal-rust/
+2025/01/18/RCore-邓氏鱼/ blogs/series/rcore/batch-processing/
+2025/01/24/RCore-始初龙/ blogs/series/rcore/cooperative-multitasking/
+2025/01/24/RCore-腔骨龙/ blogs/series/rcore/time-sharing/
+2025/01/25/CMU10414-hw0/ blogs/2025/01/25/cmu-10414-hw0/
+2025/02/06/RCore-头甲龙/ blogs/series/rcore/address-spaces/
+2025/02/06/工具流美化/ blogs/2025/02/06/customizing-my-tools/
+2025/02/09/如何阅读源码/ blogs/2025/02/09/reading-source-code/
+2025/02/13/RCore-伤齿龙/ blogs/series/rcore/process-management/
+2025/02/18/RCore-霸王龙/ blogs/series/rcore/file-systems/
+2025/02/27/内核赛周记1/ blogs/2025/02/27/kernel-competition-week-1/
+about/ /
+archives/2024/08/ blogs/archives/
+archives/2024/09/ blogs/archives/
+archives/2024/09/page/2/ blogs/archives/
+archives/2024/10/ blogs/archives/
+archives/2024/ blogs/archives/
+archives/2024/page/2/ blogs/archives/
+archives/2025/01/ blogs/archives/
+archives/2025/02/ blogs/archives/
+archives/2025/ blogs/archives/
+archives/2025/page/2/ blogs/archives/
+archives/ blogs/archives/
+archives/page/2/ blogs/archives/
+archives/page/3/ blogs/archives/
+categories/ blogs/tags/
+links/ blogs/
 page/2/
-page/3/
+page/3/ blogs/archives/
 tags/Computer-Networking/
 tags/Computer-Networking/page/2/
 tags/Machine-Learning-Systems/
@@ -53,4 +53,4 @@ tags/Operating-System/page/2/
 tags/Tools/
 tags/
 tags/research/
-test1/
+test1/ blogs/2024/08/30/markdown-rendering-test/
