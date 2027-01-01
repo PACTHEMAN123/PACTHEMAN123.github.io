@@ -306,6 +306,12 @@ span.highlight {
   color: #555;
 }
 
+@media (max-width: 350px) {
+  .profile-links > * + *::before {
+    margin-inline: 2px;
+  }
+}
+
 .profile-links button, #wechat button {
   border: none;
   background: none;
