@@ -1,0 +1,19 @@
+.entry-content {
+  -webkit-line-clamp: 3;
+  text-wrap: pretty;
+}
+
+.post-content {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.post-content pre {
+  overflow-wrap: normal;
+}
+
+@media (max-width: 600px) {
+  .post-title { font-size: 30px; }
+  .entry-header h2 { font-size: 21px; }
+  .post-content { font-size: 17px; }
+}

@@ -1,0 +1,51 @@
+baseURL: https://pactheman123.github.io/blogs/
+title: PAC's Blog
+theme: PaperMod
+defaultContentLanguage: zh
+hasCJKLanguage: true
+timeZone: Asia/Shanghai
+disablePathToLower: true
+permalinks:
+  page:
+    posts: /:year/:month/:day/:contentbasename/
+taxonomies:
+  tag: tags
+pagination:
+  pagerSize: 10
+outputs:
+  home: [HTML, RSS, JSON]
+
+menus:
+  main:
+    - {name: 归档, identifier: archives, url: "archives/", weight: 1}
+    - {name: 标签, identifier: tags, url: "tags/", weight: 2}
+    - {name: 搜索, identifier: search, url: "search/", weight: 3}
+    - {name: 学术主页, url: "../", weight: 4}
+
+params:
+  description: Jiayu Xiao 的技术博客，记录操作系统、网络和机器学习系统的学习与实践。
+  author: Jiayu Xiao
+  hideAuthor: true
+  mainSections: [posts]
+  defaultTheme: auto
+  disableSpecial1stPost: true
+  DateFormat: 2006年1月2日
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowPostNavLinks: true
+  ShowPageNums: true
+  ShowToc: true
+  ShowRssButtonInSectionTermList: true
+  search:
+    fields: [title, tags, summary, content]
+  assets:
+    favicon: images/website-icon.png
+    favicon16x16: images/website-icon.png
+    favicon32x32: images/website-icon.png
+    apple_touch_icon: images/website-icon.png
+markup:
+  tableOfContents:
+    startLevel: 1
+    endLevel: 3
+  highlight:
+    noClasses: false

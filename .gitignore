@@ -1,0 +1,5 @@
+.DS_Store
+/public/
+/blog/public/
+/blog/resources/
+/blog/.hugo_build.lock

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://pactheman123.github.io/sitemap.xml
+Sitemap: https://pactheman123.github.io/blogs/sitemap.xml

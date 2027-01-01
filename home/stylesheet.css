@@ -1,0 +1,355 @@
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_FQftx9897sxZ.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+body,
+td,
+th,
+tr,
+p,
+a {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+p a {
+  font-size: inherit;
+}
+
+strong {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+h2 {
+  margin: 0;
+  font-weight: normal;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 22px;
+}
+
+.papertitle {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.name {
+  padding-top: 20px;
+  margin: 0;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 32px;
+}
+
+.profile-intro {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 28px 20px 20px;
+}
+
+.profile-bio {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.profile-bio p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.profile-bio .name {
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.profile-photo {
+  flex: 0 0 250px;
+}
+
+.profile-photo img {
+  display: block;
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  object-position: center 70%;
+  border-radius: 50%;
+}
+
+.about-section p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+#writing p:not(.writing-meta) {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.selected-work {
+  padding: 28px 16px 20px;
+}
+
+.selected-work > h2 {
+  margin-bottom: 20px;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(220px, 34%) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  padding: 24px 0;
+  border-top: 1px solid #e4e4e4;
+}
+
+.project-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 220px;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.project-image-janus {
+  background: #f4f4f4;
+}
+
+.project-details .papertitle {
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+.project-details p {
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 10px 0 0;
+}
+
+.project-details .project-authors,
+.project-details .project-links {
+  margin-top: 8px;
+  color: #666;
+}
+
+.project-details .project-award {
+  margin-top: 10px;
+  color: #bd6c00;
+  font-weight: 700;
+}
+
+.writing-meta {
+  color: #777;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 720px) {
+  .selected-work {
+    padding: 26px 16px 18px;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-image {
+    height: 240px;
+  }
+}
+
+@media (max-width: 720px) {
+  .profile-intro {
+    flex-direction: column-reverse;
+    gap: 20px;
+    padding: 30px 16px 18px;
+  }
+
+  .profile-photo,
+  .profile-photo img {
+    width: 210px;
+    height: 210px;
+    flex-basis: 210px;
+  }
+
+}
+
+.one {
+  width: 160px;
+  height: 160px;
+  position: relative;
+}
+
+.two {
+  width: 160px;
+  height: 160px;
+  position: absolute;
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
+}
+
+.fade {
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
+}
+
+span.highlight {
+  background-color: #ffffd0;
+}
+
+.colored-box {
+    color: black;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.profile-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 16px 0;
+  font-size: clamp(14px, 4vw, 16px);
+}
+
+.profile-links > * {
+  font: inherit;
+  line-height: 2;
+}
+
+.profile-links > * + *::before {
+  content: "/";
+  margin-inline: clamp(3px, 1.3vw, 10px);
+  color: #555;
+}
+
+.profile-links button, #wechat button {
+  border: none;
+  background: none;
+  padding: 0;
+  color: #1772d0;
+  cursor: pointer;
+}
+
+.profile-links button:is(:hover, :focus), #wechat button:is(:hover, :focus) {
+  color: #f09228;
+}
+
+#wechat {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  padding: 18px 22px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 6px 36px #0002;
+}
+
+#wechat::backdrop {
+  background: #0002;
+}
+
+#wechat > button {
+  float: right;
+  font-size: 22px;
+  line-height: 18px;
+}
+
+.wechat-id {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 14px;
+  font-size: 19px;
+}
+
+.wechat-id span {
+  user-select: all;
+}
+
+#copy-wechat {
+  min-width: 60px;
+  text-align: right;
+  font-size: 15px;
+}
